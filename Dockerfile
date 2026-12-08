@@ -1,4 +1,4 @@
-FROM cookielab/slim:12.10 AS build
+FROM cookielab/slim:13.8 AS build
 
 ARG TARGETARCH
 
